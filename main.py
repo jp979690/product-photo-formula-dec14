@@ -10,7 +10,7 @@ import os
 
 LIMIT = 780
 LINE = (
-    'FORMULA: "Studio product photo of [PRODUCT + material + color], centered on [BACKGROUND: seamless matte color], [ANGLE: 45-degree hero / flat lay], [LENS: 85mm, f/8], soft diffused key light from upper left, gentle fill, subtle contact shadow, true colors, sharp label text, no props, no hands, no watermark, e-commerce catalog style." EXAMPLE: "Studio product photo of a matte sage ceramic mug, centered on seamless warm-white background, 45-degree hero angle, 85mm f/8, soft diffused key light from upper left, gentle fill, subtle contact shadow, true colors, sharp glaze detail, no props, no hands, no watermark, e-commerce catalog style."'
+    'FORMULA: "Studio product photo of [PRODUCT + material + color], centered on [BACKGROUND: seamless matte color], [ANGLE: 45-degree hero / flat lay], [LENS: 85mm, f/8], soft diffused key light from upper left, gentle fill, subtle contact shadow, true colors, sharp label text, no props, no hands, no watermark, e-commerce catalog style." EXAMPLE: "Studio product photo of a matte sage ceramic mug, centered on seamless warm-white background, 45-degree hero angle, 85mm f/8, soft diffused key light from upper left, gentle fill light, subtle contact shadow, true colors, sharp glaze detail, no props, no hands, no watermark, e-commerce catalog style."'
 )
 
 
